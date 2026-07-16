@@ -1,0 +1,99 @@
+/* 整个页面的基础样式 */
+body {
+  background-color: #e78a18aa;      /* 淡米色背景 */
+  color: #333;                    /* 深灰色文字 */
+  font-family: "Microsoft YaHei", sans-serif;  /* 字体：微软雅黑 */
+  font-size: 16px;                /* 正文字号 */
+  line-height: 1.6;               /* 行高：行与行之间空隙 */
+  margin: 0;                      /* 去掉浏览器默认边距 */
+  padding: 20px;                  /* 页面四周留 20px 空白 */
+}
+
+/* 大标题 */
+h1 {
+  color: #d4a017;                 /* 金黄色，像豆包毛色 */
+  font-size: 32px;
+  margin-bottom: 16px;            /* 标题下面空 16px */
+}
+
+/* 小标题 */
+h2 {
+  color: #8b6914;
+  font-size: 22px;
+  margin-top: 24px;               /* 小标题上面空 24px */
+  margin-bottom: 8px;
+}
+
+/* 段落 */
+p {
+  margin-bottom: 12px;            /* 段落之间空 12px */
+}
+
+/* 图片：圆角 */
+img {
+  border-radius: 12px;            /* 四角变圆 */
+  margin-bottom: 16px;
+}
+
+/* 链接 */
+a {
+  color: #d4a017;
+  text-decoration: none;          /* 去掉下划线 */
+}
+
+a:hover {
+  color: #8b6914;                 /* 鼠标放上去变色 */
+  text-decoration: underline;
+}
+/* ===== 7月15日：盒子模型 ===== */
+
+/* 给每个段落加「卡片」效果 */
+p {
+  background-color: #ffffff;
+  padding: 12px 16px;           /* 上下12px，左右16px 内边距 */
+  border: 1px solid #e8d5a8;    /* 1像素 淡金色 边框 */
+  border-radius: 8px;           /* 圆角 */
+  margin-bottom: 12px;
+}
+
+/* 给表单区域加盒子 */
+form {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 2px solid #d4a017;
+  border-radius: 12px;
+  margin-top: 16px;
+  max-width: 500px;             /* 表单最宽 500px，不会太宽 */
+}
+
+/* 输入框也加内边距 */
+input, textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* 按钮样式 */
+button {
+  background-color: #d4a017;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;              /* 鼠标变小手 */
+  margin-right: 8px;
+  margin-top: 8px;
+}
+
+button:hover {
+  background-color: #e3b747;    /* 鼠标放上去变深 */
+}
+.test-box {
+  background-color: lightblue;
+  border: 3px solid red;
+  padding: 30px;    /* 内容和红边框之间 30px */
+  margin: 30px;     /* 红边框和外面东西之间 30px */
+}
