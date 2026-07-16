@@ -1,6 +1,6 @@
 /* 整个页面的基础样式 */
 body {
-  background-color: #e78a18aa;      /* 淡米色背景 */
+  background-color:  #fff8f0;      /* 淡米色背景 */
   color: #333;                    /* 深灰色文字 */
   font-family: "Microsoft YaHei", sans-serif;  /* 字体：微软雅黑 */
   font-size: 16px;                /* 正文字号 */
@@ -91,9 +91,82 @@ button {
 button:hover {
   background-color: #e3b747;    /* 鼠标放上去变深 */
 }
-.test-box {
-  background-color: lightblue;
-  border: 3px solid red;
-  padding: 30px;    /* 内容和红边框之间 30px */
-  margin: 30px;     /* 红边框和外面东西之间 30px */
+/* ===== 7月16日：Flex 导航栏 ===== */
+
+.navbar {
+  display: flex;                  /* 开启弹性布局 */
+  justify-content: space-between; /* 左右两端对齐 */
+  align-items: center;            /* 垂直居中 */
+  background-color: #d4a017;
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-top: 30px;
+}
+
+.logo {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;                  /* 链接也横排 */
+  gap: 20px;                      /* 链接之间空 20px */
+}
+
+.nav-links a {
+  color: white;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #fff8f0;
+  text-decoration: underline;
+}
+/* ===== 7月17日：手机适配 ===== */
+
+/* 当屏幕宽度小于 600px 时（手机），用下面的样式 */
+@media (max-width: 600px) {
+
+  body {
+    padding: 12px;              /* 手机两边留少一点 */
+  }
+
+  h1 {
+    font-size: 24px;            /* 标题变小 */
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  img {
+    width: 100%;                /* 图片占满屏幕宽，不超出 */
+    max-width: 300px;
+  }
+
+  .navbar {
+    flex-direction: column;     /* 导航从横排变竖排 */
+    gap: 10px;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column;     /* 链接也竖排 */
+    gap: 8px;
+  }
+
+  form {
+    max-width: 100%;            /* 表单占满宽 */
+  }
+
+  input, textarea {
+    width: 100%;                /* 输入框占满宽，方便手指点 */
+    box-sizing: border-box;     /* 宽度包含 padding，不溢出 */
+  }
+}
+body {
+  /* ... 你原来的样式 ... */
+  max-width: 800px;             /* 最宽 800px */
+  margin: 0 auto;               /* 居中显示 */
 }
